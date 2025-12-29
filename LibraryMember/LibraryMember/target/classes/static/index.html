@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Library Member CRUD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Library Member Management</h2>
+
+<div class="form">
+    <input type="number" id="memberId" placeholder="Member ID">
+    <input type="text" id="name" placeholder="Name">
+    <input type="email" id="email" placeholder="Email">
+    <input type="text" id="phone" placeholder="Phone">
+
+    <button onclick="addMember()">Add Member</button>
+    <button onclick="updateMember()">Update Member</button>
+</div>
+
+<h3>Members List</h3>
+
+<table>
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Phone</th>
+        <th>Action</th>
+    </tr>
+    </thead>
+    <tbody id="memberTable"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
